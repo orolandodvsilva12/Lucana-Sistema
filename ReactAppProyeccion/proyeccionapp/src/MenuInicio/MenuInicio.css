@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&display=swap');
+
+.dashboard-bg {
+font-family: 'Playfair Display', serif;
+  background-color: #e6ecf0;
+}
+
+.sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #0d1b2a, #1b263b);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 3px 0 10px rgba(0,0,0,0.1);
+  border-radius: 0 12px 12px 0;
+}
+
+.sidebar-header h2 {
+  font-size: 1.8rem;
+  letter-spacing: 0.5px;
+}
+
+.sidebar-nav .nav-link {
+  font-size: 1.05rem;
+  font-weight: 500;
+  padding: 0.75rem 1rem;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.hover-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.active-link {
+  background-color: #415a77;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.content-area {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}

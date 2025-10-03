@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.PaginaPrincipal {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #27344E,#27344E, #465D8B);
+  color: white;
+  padding: 20px;
+}
+
+.btn-custom {
+  background: #1b263b;
+  border: 2px solid #415a77;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.btn-custom:hover {
+  background: #415a77;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.titulo {
+  font-size: 2.8rem;
+  font-weight: 600;
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  opacity: 0.9;
+}
